@@ -12,4 +12,4 @@ Photogrammetry and Gaussian splatting, lighting, camera parameters, Shader Graph
 
 ## Tools
 
-Unity 6 (URP) · RealityScan · Luma AI · PyVista · Poly Haven HDRIs
+Unity 6 (URP) , RealityScan , Luma AI , PyVista , Poly Haven HDRIs
